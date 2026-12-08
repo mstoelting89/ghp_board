@@ -1,1 +1,3 @@
 docker-compose.yml
+# Roh-Export der alten Datenbank (personenbezogene Daten) – nie committen
+JSON_Stand_*/
